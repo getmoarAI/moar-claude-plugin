@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moar": {
+      "command": "/bin/sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/moar-mcp.sh"]
+    }
+  }
+}

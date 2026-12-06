@@ -1,0 +1,10 @@
+{
+  "name": "moar",
+  "displayName": "moar for Mac",
+  "version": "1.0.0",
+  "description": "Lets Claude answer questions from the files on your Mac through moar for Mac. Each passage comes with its source, and private details are masked before Claude sees them.",
+  "author": { "name": "moar", "url": "https://getmoar.ai" },
+  "homepage": "https://getmoar.ai/docs",
+  "license": "MIT",
+  "keywords": ["files", "documents", "search", "privacy", "mac", "pdf", "excel"]
+}
